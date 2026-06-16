@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Noto Sans Telugu", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  
+  --color-brand-beige: #fdfbf7;
+  --color-brand-gold: #d99c3a;
+  --color-brand-gold-dark: #b87b20;
+  --color-brand-green: #2e6242;
+  --color-brand-green-dark: #1b422a;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fdfbf7;
+}
+::-webkit-scrollbar-thumb {
+  background: #d99c3a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b87b20;
+}
+
+body {
+  background-color: #fdfbf7;
+  color: #1a150c;
+  overflow-x: hidden;
+}
+
+.leaf-overlay {
+  background-image: radial-gradient(#2e6242 0.5px, transparent 0.5px);
+  background-size: 16px 16px;
+  opacity: 0.05;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Inti Bhojanam",
+  "description": "Modern responsive website for Inti Bhojanam (ఇంటి భోజనం) restaurant in Vijayawada, Andhra Pradesh, featuring a homestyle food menu, reservation contacts, and real-time WhatsApp integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
